@@ -4,8 +4,9 @@ public class Player {
 	private int score;
 	public Player(String name) {this.name= name;}
 	public int getNum() {return num;}
-	public String getName() {return name;}
 	public void setNum(int num) {this.num=num;}
-	public void setScore(int score) {this.score = score;}
+	public String getName() {return name;}
+	
 	public int getScore() {return score;}
+	public void setScore(int score) {this.score = score;}
 }
